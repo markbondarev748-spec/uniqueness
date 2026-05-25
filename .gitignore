@@ -1,0 +1,6 @@
+db.sqlite
+db.sqlite-journal
+*.pyc
+__pycache__/
+.venv/
+.env
